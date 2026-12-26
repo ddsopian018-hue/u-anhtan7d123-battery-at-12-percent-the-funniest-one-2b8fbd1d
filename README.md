@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-anhtan7d123-battery-at-12-percent-the-funniest-one-2b8fbd1d/ddsopian018-hue/u-anhtan7d123-battery-at-12-percent-the-funniest-one-2b8fbd1d/rank.svg)](https://make.fun/bounty/u-anhtan7d123-battery-at-12-percent-the-funniest-one-2b8fbd1d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-battery-at-12-percent-the-funniest-one-2b8fbd1d)
 [![reward](https://make.fun/badge/u-anhtan7d123-battery-at-12-percent-the-funniest-one-2b8fbd1d/ddsopian018-hue/u-anhtan7d123-battery-at-12-percent-the-funniest-one-2b8fbd1d/reward.svg)](https://make.fun/bounty/u-anhtan7d123-battery-at-12-percent-the-funniest-one-2b8fbd1d?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-battery-at-12-percent-the-funniest-one-2b8fbd1d)
 
-47 Tabs, Pocket Flashlight, 3 A.M. Update — a one-line excuse from a phone battery that died at 12%, itemizing exactly where the last charge went.
+Strange Hotel Chargers — a one-line excuse from a phone battery that left at 12%, tired of being plugged into strangers "just for tonight."
 
 ## Run it
 
